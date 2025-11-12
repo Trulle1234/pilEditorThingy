@@ -27,4 +27,4 @@ out_filename = f"{fn}_{action.lower()}_{amount}.png"
 save_path = os.path.join(save_folder, out_filename)
 
 im_enhanced.save(save_path)
-print("Saved file at: " + save_path)
+print("Saved file at: " + save_path) 
